@@ -1825,6 +1825,108 @@ body.authenticated main.wrap > details.panel > summary.collapsible-heading::afte
 }
 </style>
 
+<style id="pwa-mobile-baseline-20261129">
+/* Installed PWA: use the approved phone layout even when Android exposes a
+   desktop-sized layout viewport. Keep ordinary desktop browser layout intact. */
+@media (display-mode: standalone) and (max-width:1100px) {
+  #loginScreen {
+    grid-template-columns:1fr!important;
+    min-height:100svh!important;
+    padding:22px 16px!important;
+    align-content:center!important;
+    gap:0!important;
+  }
+  #loginScreen .login-art {display:none!important}
+  #loginScreen .login-card {
+    width:min(100%,520px)!important;
+    max-width:100%!important;
+    padding:34px 28px!important;
+    border-radius:30px!important;
+  }
+  #loginScreen .login-card p {margin-bottom:28px!important}
+  body.authenticated .wrap {
+    width:100%!important;
+    max-width:100%!important;
+    padding:12px!important;
+  }
+  body.authenticated .top {
+    display:flex!important;
+    flex-direction:row!important;
+    flex-wrap:wrap!important;
+    align-items:flex-start!important;
+    gap:12px!important;
+    padding:17px!important;
+  }
+  body.authenticated .top>div:first-child {flex:1 1 100%!important;min-width:0!important}
+  body.authenticated .top .auth-actions {flex:1 1 100%!important;width:100%!important;justify-content:flex-end!important}
+  body.authenticated .panel {padding:14px!important;border-radius:17px!important}
+  body.authenticated .collapsible-panel>.collapsible-heading {padding:14px!important}
+  body.authenticated .summary-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  body.authenticated #dailyAttendance {
+    width:100%!important;min-width:0!important;max-width:100%!important;overflow:hidden!important;
+  }
+  body.authenticated #dailyAttendance>.tablewrap {
+    display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;
+    overflow-x:hidden!important;overflow-y:visible!important;border:0!important;border-radius:0!important;
+  }
+  body.authenticated #dailyAttendance>.tablewrap>table,
+  body.authenticated #dailyAttendance>.tablewrap>table>tbody {
+    display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;
+  }
+  body.authenticated #dailyAttendance>.tablewrap>table {
+    table-layout:fixed!important;border-collapse:separate!important;
+  }
+  body.authenticated #dailyAttendance>.tablewrap>table>thead {display:none!important}
+  body.authenticated #dailyAttendance>.tablewrap>table>tbody>tr {
+    display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    gap:8px 12px!important;padding:14px!important;margin:0 0 12px!important;
+    box-sizing:border-box!important;background:#fff!important;
+    border:1px solid #e5a63d!important;border-radius:18px!important;
+    box-shadow:0 3px 10px #9a34120a!important;
+  }
+  body.authenticated #dailyAttendance>.tablewrap>table>tbody>tr>td {
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;
+    justify-content:flex-start!important;gap:5px!important;width:100%!important;
+    min-width:0!important;max-width:100%!important;padding:3px!important;
+    border:0!important;border-bottom:1px solid #f5e7dc!important;
+    white-space:normal!important;overflow-wrap:anywhere!important;
+    box-sizing:border-box!important;font-size:13px!important;
+  }
+  body.authenticated #dailyAttendance td:before {
+    content:attr(data-label)!important;display:block!important;color:#667085!important;
+    font-size:12px!important;line-height:1.3!important;font-weight:700!important;
+  }
+  body.authenticated #dailyAttendance td:nth-child(1),
+  body.authenticated #dailyAttendance td:nth-child(2),
+  body.authenticated #dailyAttendance td:last-child {grid-column:1/-1!important}
+  body.authenticated #dailyAttendance td input,
+  body.authenticated #dailyAttendance td select {
+    display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;
+    min-height:42px!important;box-sizing:border-box!important;
+  }
+  body.authenticated #dailyAttendance .time-entry {
+    display:flex!important;align-items:center!important;gap:6px!important;width:100%!important;
+    min-width:0!important;max-width:100%!important;box-sizing:border-box!important;
+  }
+  body.authenticated #dailyAttendance .time-entry input {
+    flex:1 1 0!important;width:0!important;min-width:0!important;max-width:100%!important;
+  }
+  body.authenticated #dailyAttendance .time-entry .period-button {
+    flex:0 0 48px!important;width:48px!important;min-width:48px!important;max-width:48px!important;
+    min-height:38px!important;padding:8px 4px!important;
+  }
+  body.authenticated #dailyAttendance td:last-child button {
+    width:100%!important;min-width:0!important;align-self:stretch!important;
+  }
+}
+@media (display-mode: standalone) and (max-width:420px) {
+  #loginScreen {padding:14px!important}
+  #loginScreen .login-card {padding:30px 22px!important;border-radius:26px!important}
+  #loginScreen .login-card h1 {font-size:28px!important}
+}
+</style>
+
 
 <style id="mobile-auto-logout-settings-20261124-styles">
 /* Show the same automatic logout controls on desktop and mobile. */
