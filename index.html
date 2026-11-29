@@ -2036,6 +2036,59 @@ body.authenticated main.wrap > details.panel > summary.collapsible-heading::afte
 }
 </style>
 
+
+<style id="mobile-compact-spacing-20261129">
+/* Compact mobile spacing only: preserve the vertical section order and all logic. */
+@media (hover:none) and (pointer:coarse) {
+  body.authenticated main.wrap > .panel {
+    margin-top:14px !important;
+    padding:12px !important;
+  }
+  body.authenticated main.wrap > details.panel > .collapsible-heading {
+    padding:12px !important;
+    gap:9px !important;
+  }
+  body.authenticated main.wrap > details.panel > .collapsible-content {
+    padding:0 11px 11px !important;
+  }
+  body.authenticated .drop {
+    padding:16px !important;
+  }
+  body.authenticated .summary-grid {
+    gap:9px !important;
+    margin-top:11px !important;
+  }
+  body.authenticated .summary-grid > .metric {
+    padding:12px !important;
+  }
+  body.authenticated .metric strong {
+    margin-top:4px !important;
+  }
+  body.authenticated #dailyAttendance > .top {
+    gap:8px !important;
+  }
+  body.authenticated #dailyAttendance .tablewrap {
+    margin-top:9px !important;
+  }
+  body.authenticated #dailyAttendance tbody tr {
+    gap:7px !important;
+    padding:10px !important;
+    margin-bottom:10px !important;
+  }
+  body.authenticated #dailyAttendance tbody td {
+    padding:2px !important;
+    gap:4px !important;
+  }
+  body.authenticated .controls {
+    gap:7px !important;
+  }
+  body.authenticated .controls button,
+  body.authenticated .filebtn {
+    padding:9px 11px !important;
+  }
+}
+</style>
+
 </head>
 <body class="auth-checking">
 <div id="authLoading" role="status" aria-live="polite"><span class="auth-loading-ripple" aria-hidden="true"><i></i><i></i><i></i><b></b></span><span>Refreshing</span></div>
