@@ -1846,6 +1846,94 @@ body.authenticated main.wrap > details.panel > summary.collapsible-heading::afte
 }
 </style>
 
+
+<style>
+/* Touch-device fallback: Android Chrome may report a desktop-sized viewport
+   when "Desktop site" is enabled. Use the mobile card layout on touch devices
+   even when the CSS viewport is wider than 760px. */
+@media (pointer: coarse) and (hover: none) {
+  body.authenticated .wrap {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 12px !important;
+  }
+  body.authenticated .panel:has(> .tablewrap) .tablewrap {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+    border: 0 !important;
+  }
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table),
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table) > tbody {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    table-layout: auto !important;
+  }
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table) > thead {
+    display: none !important;
+  }
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table) > tbody > tr {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 12px !important;
+    margin: 0 0 12px !important;
+    border: 1px solid var(--ui-border, #D8E7F7) !important;
+    border-radius: 14px !important;
+    background: #fff !important;
+    box-shadow: 0 3px 12px #173B650D !important;
+  }
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table) > tbody > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 5px !important;
+    min-width: 0 !important;
+    padding: 3px !important;
+    border: 0 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    font-size: 13px !important;
+  }
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table) > tbody > tr > td:nth-child(1),
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table) > tbody > tr > td:nth-child(2),
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table) > tbody > tr > td:last-child {
+    grid-column: 1 / -1 !important;
+  }
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table) td input,
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table) td select {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    min-height: 38px !important;
+  }
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table) .time-entry {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 4px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table) .time-entry input {
+    flex: 1 1 auto !important;
+    width: 1% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+  body.authenticated .panel:has(> .tablewrap) .tablewrap > table:not(.performance-table) .time-entry .period-button {
+    flex: 0 0 46px !important;
+    width: 46px !important;
+    min-width: 46px !important;
+    min-height: 38px !important;
+  }
+  body.authenticated .panel {
+    border-radius: 16px !important;
+  }
+}
+</style>
+
 </head>
 <body class="auth-checking">
 <div id="authLoading" role="status" aria-live="polite"><span class="auth-loading-ripple" aria-hidden="true"><i></i><i></i><i></i><b></b></span><span>Refreshing</span></div>
